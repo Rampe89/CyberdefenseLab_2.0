@@ -244,7 +244,7 @@
   <script src="assets/js/lab-state.js"></script>
   <script src="assets/js/lab-ui.js" defer></script>
 </head>
-<body>
+<body class="classic-home">
   <!-- Header & Navigation -->
   <header>
     <h1>CyberDefense Lab 🧪</h1>
@@ -274,7 +274,7 @@
     <!-- Aufgabenbereiche -->
     <div class="flex-container category-columns">
       <details class="column category-panel" id="grundlagen-panel" open>
-        <summary>🟢 Grundlagen</summary>
+        <summary>Grundlagen</summary>
         <p class="top-info">Niedrigschwellige Einstiege in typische Web-Prinzipien. Hier startet auch die Spur zum geschützten Bereich.</p>
 
         <div class="task">
@@ -322,7 +322,7 @@
       </details>
 
       <details class="column category-panel" id="analysis-panel" open>
-        <summary>🟡 Analyse & Angriffe 🔒</summary>
+        <summary>Analyse &amp; Angriffe<svg class="lock-mark" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Gesperrt"><rect x="3" y="9" width="14" height="11" rx="2"/><path d="M6 9V6a4 4 0 0 1 8 0v3M10 13v3"/></svg></summary>
         <p class="top-info">Dieser Bereich wird per Passwort freigeschaltet. Das Passwort soll über das Brute-Force-Lab erschlossen werden.</p>
 
         <div id="analysis-password-container" class="lock-box">
@@ -382,7 +382,7 @@
     </div>
 
     <details class="category-panel category-full" id="advanced-panel">
-      <summary>🔒 Erweiterte Labs</summary>
+      <summary>Erweiterte Labs<svg class="lock-mark" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Gesperrt"><rect x="3" y="9" width="14" height="11" rx="2"/><path d="M6 9V6a4 4 0 0 1 8 0v3M10 13v3"/></svg></summary>
       <p class="top-info">Hier liegt das angeleitete SQL-Injection-Lab. Tipp: Folge im Gobuster-Lab dem Treffer zum Asset-Bereich und untersuche dort die Datei <code>passwords.pdf</code>.</p>
 
       <div id="advanced-password-container" class="lock-box">
@@ -405,7 +405,7 @@
 
 
     <details class="category-panel category-full" id="linux-panel">
-      <summary>🖥️ Linux Grundkurs</summary>
+      <summary>Linux Grundkurs</summary>
       <p class="top-info">Ein zusätzliches Terminal-Lab für grundlegende Linux-Kommandos. Hier geht es weniger um einen einzelnen Angriff als um Werkzeugverständnis und Orientierung im Dateisystem.</p>
 
       <div class="task">
@@ -420,7 +420,7 @@
     </details>
 
     <details class="category-panel category-full" id="expert-panel">
-      <summary>⌨️ Expert Mode</summary>
+      <summary>Expert Mode</summary>
       <div class="task expert-card">
         <div>
           <h3>Reduzierte Terminal-Ansicht</h3>
@@ -435,7 +435,7 @@
     </details>
 
     <details class="category-panel category-full" id="teacher-panel">
-      <summary>🔒 Didaktischer Kommentar für Lehrkräfte</summary>
+      <summary>Didaktischer Kommentar für Lehrkräfte<svg class="lock-mark" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.8" role="img" aria-label="Gesperrt"><rect x="3" y="9" width="14" height="11" rx="2"/><path d="M6 9V6a4 4 0 0 1 8 0v3M10 13v3"/></svg></summary>
       <p class="top-info">Dieser Bereich ist für Lehrkräfte vorgesehen. Die lokale Freischaltung dient der Unterrichtssteuerung; sie ist kein Zugriffsschutz.</p>
 
       <div id="teacher-password-container" class="lock-box">
